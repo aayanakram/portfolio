@@ -68,7 +68,7 @@ export default function Simple() {
         </header>
 
         <div className="simple-top">
-          <p className="simple-lead">Computer Engineering student at McMaster University. {site.summary}</p>
+          <p className="simple-lead">Computer Engineering at McMaster University. {site.summary}</p>
           <FocusWidget profile={profile} />
         </div>
 
