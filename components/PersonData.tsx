@@ -6,7 +6,7 @@ const person = {
   "@type": "Person",
   name: site.name,
   url: "https://aayan.ca",
-  description: `Computer Engineering student at McMaster University. ${site.summary}`,
+  description: `Computer Engineering at McMaster University. ${site.summary}`,
   affiliation: { "@type": "CollegeOrUniversity", name: "McMaster University" },
   sameAs: [site.linkedin, site.github],
 };
