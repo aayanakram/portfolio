@@ -10,7 +10,7 @@ for (const folder of ["public/models", "public/models/light"])
 /* Every page is a plain file in out/. worker/index.ts and public/_headers are the rest of the site. */
 const nextConfig: NextConfig = {
   output: "export",
-  env: { MODELS_VERSION: hash.digest("hex").slice(0, 10) },
+  env: { MODELS_VERSION: hash.digest("hex").slice(0, 10), BUILD_YEAR: String(new Date().getFullYear()) },
 };
 
 export default nextConfig;
